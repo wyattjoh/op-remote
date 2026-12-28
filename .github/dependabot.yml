@@ -20,10 +20,6 @@ updates:
       npm:
         patterns:
           - "*"
-    ignore:
-      - dependency-name: zod
-        update-types:
-          - version-update:semver-major
     commit-message:
       prefix: "chore"
       include: scope
