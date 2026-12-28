@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.4](https://github.com/wyattjoh/op-remote/compare/op-remote-v0.5.3...op-remote-v0.5.4) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** resolve critical and high dependency advisories ([5bd9f46](https://github.com/wyattjoh/op-remote/commit/5bd9f46543d8d6b7f745ca2e229f1cadad0e061e))
+
 ## [0.5.3](https://github.com/wyattjoh/op-remote/compare/op-remote-v0.5.2...op-remote-v0.5.3) (2026-04-11)
 
 
